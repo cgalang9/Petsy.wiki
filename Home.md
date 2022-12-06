@@ -1,6 +1,6 @@
 # Welcome to the Petsy wiki!
 
-[Feature List](https://github.com/jhpremo/Petsy-group-project/wiki/Feature-List)
+[Feature List](https://github.com/cgalang9/Petsy/wiki/Feature-List)
 
 [User Stories](https://github.com/jhpremo/Petsy-group-project/wiki/User-Stories)
 
