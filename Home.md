@@ -2,7 +2,7 @@
 
 [Feature List](https://github.com/cgalang9/Petsy/wiki/Feature-List)
 
-[User Stories](https://github.com/jhpremo/Petsy-group-project/wiki/User-Stories)
+[User Stories](https://github.com/cgalang9/Petsy/wiki/User-Stories)
 
 [Database Schema](https://github.com/jhpremo/Petsy-group-project/wiki/Database-Schema)
 
