@@ -10,7 +10,5 @@
 
 [API docs](https://github.com/jhpremo/Petsy-group-project/wiki/API-Docs)
 
-##
-[Link to our original wiki prior to fork](https://github.com/jhpremo/Petsy-group-project/wiki)
 
 
